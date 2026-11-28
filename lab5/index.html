@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторная работа №5 — Вариант 18</title>
+  <style>:root{--ink:#26344a;--muted:#778398;--blue:#4e79b8;--blue-dark:#355e99;--pale:#edf3fb;--line:#e1e7ef;--yellow:#f6c45c;--paper:#f5f7fb;--green:#4a875f}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}.topbar{height:66px;padding:0 clamp(18px,7vw,100px);display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-size:10px;font-weight:700;letter-spacing:.1em}.brand-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--blue);color:white;font:bold 12px monospace;letter-spacing:-1px}.variant{padding:8px 11px;border-radius:20px;background:var(--pale);color:var(--blue);font-size:9px;font-weight:700;letter-spacing:.08em}.page{width:min(100% - 36px,940px);margin:0 auto}.intro{padding:54px 0 30px;border-bottom:1px solid var(--line)}.eyebrow,.task-kicker,footer{font-size:9px;font-weight:700;letter-spacing:.13em}.eyebrow{margin:0 0 15px;color:var(--blue)}h1,h2,h3,p{margin-top:0}.intro h1{margin-bottom:13px;font-size:clamp(36px,6vw,58px);line-height:1.06;letter-spacing:-.055em}.intro h1 span{color:var(--blue)}.intro-sub{margin:0;color:var(--muted);font-size:13px}.quick-nav{display:flex;gap:9px;margin-top:22px}.quick-nav a{padding:8px 12px;border:1px solid var(--line);border-radius:20px;background:#fff;color:#61728c;font-size:10px;text-decoration:none;transition:background .2s,color .2s,border-color .2s}.quick-nav a:hover{border-color:#c8d7ec;background:var(--pale);color:var(--blue-dark)}.task-card{padding:24px 26px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 7px 20px #3047660a}.task-heading{display:flex;align-items:center;gap:12px;margin-bottom:20px}.task-number{display:grid;place-items:center;flex:none;width:35px;height:35px;border-radius:10px;background:var(--blue);color:#fff;font-size:11px;font-weight:700}.task-number.light{background:#fff4d7;color:#9a7220}.task-kicker{margin:0 0 5px;color:#8b97a8;font-size:8px}.task-heading h2,.section-title h2{margin:0;font-size:21px;letter-spacing:-.035em}.task-heading h3{margin:0;font-size:17px;letter-spacing:-.025em}.date-form{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:12px;align-items:end}.date-form label,.full-label{display:block;margin-bottom:7px;color:#58677d;font-size:10px;font-weight:600}.date-form input,textarea{display:block;width:100%;min-height:43px;margin-top:7px;padding:10px 12px;border:1px solid #dfe5ee;border-radius:7px;outline:0;background:#fff;color:var(--ink);font:12px Arial,sans-serif;transition:border-color .2s,box-shadow .2s}.date-form input:focus,textarea:focus{border-color:#88a8d5;box-shadow:0 0 0 3px #edf3fc}.task-card button{min-height:43px;padding:0 15px;border:0;border-radius:7px;background:var(--blue);color:#fff;font:600 10px Arial,sans-serif;cursor:pointer;transition:background .2s,transform .2s}.task-card button:hover{background:var(--blue-dark);transform:translateY(-1px)}.task-card button span{margin-left:9px;color:#ffe08a;font-size:15px;vertical-align:-1px}.result{display:block;min-height:0;margin-top:0;color:var(--green);font-size:12px;line-height:1.6}.result:not(:empty){margin-top:15px;padding:11px 13px;border:1px solid #dcebdc;border-radius:7px;background:#f2f8f1}.result.error:not(:empty){border-color:#f1d9d5;background:#fff5f3;color:#ad5145}.task-area{padding-top:39px}.section-title{display:flex;align-items:end;justify-content:space-between;margin-bottom:16px}.section-title h2{font-size:25px}.section-title>p{margin:0 0 3px;color:var(--muted);font-size:10px}.array-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.subtask-card{padding:21px}.subtask-card .task-heading{margin-bottom:12px}.task-text{min-height:36px;margin-bottom:14px;color:var(--muted);font-size:11px;line-height:1.55}textarea{min-height:74px;margin:0 0 11px;resize:vertical;line-height:1.5}.subtask-card button,.string-card button{width:100%}.string-card{margin:34px 0 35px}.string-card .task-heading{margin-bottom:15px}.string-card textarea{min-height:82px}.string-card button{width:auto;min-width:148px}.string-card .result:not(:empty){margin-top:14px}footer{display:flex;justify-content:space-between;padding:20px 0 24px;border-top:1px solid var(--line);color:#909bad;font-size:8px}
+@media(max-width:700px){.topbar{height:60px;padding:0 15px}.page{width:calc(100% - 28px)}.intro{padding:40px 0 24px}.intro h1{font-size:clamp(33px,9vw,46px)}.intro-sub{font-size:12px}.quick-nav{gap:6px}.quick-nav a{padding:7px 9px;font-size:9px}.task-card{padding:19px 16px}.date-form{grid-template-columns:repeat(3,1fr);gap:9px}.date-form button{grid-column:1/-1;width:100%}.task-area{padding-top:31px}.section-title{align-items:flex-start;flex-direction:column;gap:7px}.section-title h2{font-size:22px}.array-grid{grid-template-columns:1fr;gap:12px}.subtask-card{padding:18px 16px}.task-text{min-height:0}.string-card{margin:28px 0}.string-card button{width:100%}footer{gap:10px;font-size:7px}}
+@media(max-width:370px){.date-form{grid-template-columns:1fr 1fr}.date-form label:last-of-type{grid-column:1/-1}.date-form button{grid-column:1/-1}.quick-nav a{font-size:8px}}</style>
+  
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-icon">JS</span><span>ЛАБОРАТОРНАЯ №5</span></a>
+    <span class="variant">ВАРИАНТ 18</span>
+  </header>
+  <main id="top" class="page">
+    <section class="intro">
+      <p class="eyebrow">ПРОГРАММИРОВАНИЕ НА JAVASCRIPT</p>
+      <h1>Проверка данных<br><span>и работа со строками</span></h1>
+      <p class="intro-sub">Выберите задание и введите свои данные.</p>
+      <nav class="quick-nav" aria-label="Задания"><a href="#date-task">01 Дата</a><a href="#array-task">02 Массивы</a><a href="#string-task">03 Строки</a></nav>
+    </section>
+
+    <section id="date-task" class="task-card">
+      <div class="task-heading"><span class="task-number">01</span><div><p class="task-kicker">ЗАДАНИЕ 1</p><h2>Проверка даты</h2></div></div>
+      <form id="date-form" class="date-form">
+        <label>День<input id="day" name="day" type="number" min="1" max="31" value="29" required></label>
+        <label>Месяц<input id="month" name="month" type="number" min="1" max="12" value="2" required></label>
+        <label>Год<input id="year" name="year" type="number" min="1" max="9999" value="2024" required></label>
+        <button type="submit">Проверить дату <span>→</span></button>
+      </form>
+      <output id="date-result" class="result" aria-live="polite"></output>
+    </section>
+
+    <section id="array-task" class="task-area">
+      <div class="section-title"><div><p class="task-kicker">ЗАДАНИЕ 2</p><h2>Работа с массивом</h2></div><p>Введите числа через пробел или запятую</p></div>
+      <div class="array-grid">
+        <article class="task-card subtask-card">
+          <div class="task-heading"><span class="task-number light">А</span><div><p class="task-kicker">ЧАСТЬ А</p><h3>Сумма между e</h3></div></div>
+          <p class="task-text">Сумма элементов между первым и последним числами, близкими к e с точностью 10⁻⁵.</p>
+          <form id="sum-form">
+            <label class="full-label" for="sum-array">Массив чисел</label>
+            <textarea id="sum-array" rows="3" spellcheck="false">1, 2.71828, 4, 5, 2.718281, 8</textarea>
+            <button type="submit">Вычислить сумму <span>→</span></button>
+          </form>
+          <output id="sum-result" class="result" aria-live="polite"></output>
+        </article>
+        <article class="task-card subtask-card">
+          <div class="task-heading"><span class="task-number light">Б</span><div><p class="task-kicker">ЧАСТЬ Б</p><h3>Удаление элементов</h3></div></div>
+          <p class="task-text">Удалить числа, у которых сумма цифр целой части по модулю — простое число.</p>
+          <form id="filter-form">
+            <label class="full-label" for="filter-array">Массив чисел</label>
+            <textarea id="filter-array" rows="3" spellcheck="false">-12, 23, 15, 4.7, 32, 100</textarea>
+            <button type="submit">Обработать массив <span>→</span></button>
+          </form>
+          <output id="filter-result" class="result" aria-live="polite"></output>
+        </article>
+      </div>
+    </section>
+
+    <section id="string-task" class="task-card string-card">
+      <div class="task-heading"><span class="task-number">03</span><div><p class="task-kicker">ЗАДАНИЕ 4</p><h2>Самое длинное слово</h2></div></div>
+      <form id="word-form">
+        <label class="full-label" for="sentence">Предложение</label>
+        <textarea id="sentence" rows="3">Скоро наступит тёплая весна и расцветут цветы.</textarea>
+        <button type="submit">Найти слово <span>→</span></button>
+      </form>
+      <output id="word-result" class="result" aria-live="polite"></output>
+    </section>
+    <footer><span>ЛАБОРАТОРНАЯ РАБОТА · WEB-ПРИЛОЖЕНИЕ</span><span>ВАРИАНТ 18</span></footer>
+  </main>
+<script>
+const EPSILON = 1e-5;
+
+function showResult(element, text, isError = false) {
+  element.textContent = text;
+  element.classList.toggle('error', isError);
+}
+
+function parseNumbers(text) {
+  const trimmed = text.trim();
+  if (!trimmed) return null;
+  const parts = trimmed.split(/[\s,;]+/);
+  const numbers = [];
+  for (let i = 0; i < parts.length; i++) {
+    const number = Number(parts[i]);
+    if (!Number.isFinite(number)) return null;
+    numbers[numbers.length] = number;
+  }
+  return numbers;
+}
+
+function isLeapYear(year) {
+  return year % 400 === 0 || (year % 4 === 0 && year % 100 !== 0);
+}
+
+document.querySelector('#date-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const day = Number(document.querySelector('#day').value);
+  const month = Number(document.querySelector('#month').value);
+  const year = Number(document.querySelector('#year').value);
+  const result = document.querySelector('#date-result');
+  if (![day, month, year].every(Number.isInteger) || year < 1 || month < 1 || month > 12) {
+    showResult(result, 'Введите целые числа: день, месяц и год.', true);
+    return;
+  }
+  const daysInMonth = [31, isLeapYear(year) ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+  if (day < 1 || day > daysInMonth[month - 1]) {
+    showResult(result, `Такой даты нет: в этом месяце ${daysInMonth[month - 1]} дн.`, true);
+    return;
+  }
+  const yearType = isLeapYear(year) ? 'високосный, 366 дней' : 'невисокосный, 365 дней';
+  showResult(result, `Дата ${String(day).padStart(2, '0')}.${String(month).padStart(2, '0')}.${year} корректна. Год ${yearType}.`);
+});
+
+document.querySelector('#sum-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const result = document.querySelector('#sum-result');
+  const values = parseNumbers(document.querySelector('#sum-array').value);
+  if (!values) {
+    showResult(result, 'Введите массив действительных чисел.', true);
+    return;
+  }
+  let first = -1;
+  let last = -1;
+  for (let i = 0; i < values.length; i++) {
+    if (Math.abs(values[i] - Math.E) <= EPSILON) {
+      if (first === -1) first = i;
+      last = i;
+    }
+  }
+  if (first === -1) {
+    showResult(result, 'В массиве нет элементов, близких к e с точностью 10⁻⁵.', true);
+    return;
+  }
+  let sum = 0;
+  for (let i = first + 1; i < last; i++) sum += values[i];
+  showResult(result, `Индексы граничных элементов: ${first + 1} и ${last + 1}. Сумма между ними: ${sum}.`);
+});
+
+function isPrime(number) {
+  if (number < 2) return false;
+  for (let divisor = 2; divisor * divisor <= number; divisor++) {
+    if (number % divisor === 0) return false;
+  }
+  return true;
+}
+
+function hasPrimeDigitSum(value) {
+  const integerPart = Math.floor(Math.abs(value));
+  const digitSum = String(integerPart).split('').reduce((sum, digit) => sum + Number(digit), 0);
+  return isPrime(digitSum);
+}
+
+document.querySelector('#filter-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const result = document.querySelector('#filter-result');
+  const values = parseNumbers(document.querySelector('#filter-array').value);
+  if (!values) {
+    showResult(result, 'Введите массив действительных чисел.', true);
+    return;
+  }
+  const removed = values.filter(hasPrimeDigitSum);
+  const remaining = values.filter((value) => !hasPrimeDigitSum(value));
+  showResult(result, `Удалены: [${removed.join(', ') || 'нет'}]. Остались: [${remaining.join(', ')}].`);
+});
+
+document.querySelector('#word-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const result = document.querySelector('#word-result');
+  const sentence = document.querySelector('#sentence').value;
+  const words = sentence.match(/[A-Za-zА-Яа-яЁё]+(?:[-’'][A-Za-zА-Яа-яЁё]+)*/g) || [];
+  if (!words.length) {
+    showResult(result, 'Введите предложение с буквами.', true);
+    return;
+  }
+  const longestLength = words.reduce((max, word) => Math.max(max, word.length), 0);
+  const longestWords = words.filter((word) => word.length === longestLength);
+  showResult(result, `Самое длинное слово: ${longestWords.join(', ')} (${longestLength} букв${longestLength === 1 ? 'а' : longestLength < 5 ? 'ы' : ''}).`);
+});
+</script>
+</body>
+</html>
