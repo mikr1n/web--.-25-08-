@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Форма анкеты с проверкой введённых данных">
+    <title>Анкета пользователя</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <section class="card" aria-labelledby="page-title">
+            <header class="card__header">
+                <p class="eyebrow">Лабораторная работа 6</p>
+                <h1 id="page-title">Анкета пользователя</h1>
+                <p class="intro">Заполните поля формы. Обязательные поля отмечены звёздочкой.</p>
+            </header>
+
+            <form action="#" method="post" name="reg_form" id="reg_form" novalidate>
+                <div class="field" id="name-group">
+                    <label for="name">Имя <span aria-hidden="true">*</span></label>
+                    <input type="text" name="name" id="name" autocomplete="name" placeholder="Например, Анна Иванова" required aria-describedby="name-error">
+                    <small class="error-text" id="name-error"></small>
+                </div>
+
+                <div class="field" id="email-group">
+                    <label for="email">Email <span aria-hidden="true">*</span></label>
+                    <input type="email" name="email" id="email" autocomplete="email" placeholder="name@example.com" required aria-describedby="email-error">
+                    <small class="error-text" id="email-error"></small>
+                </div>
+
+                <div class="field" id="phone-group">
+                    <label for="phone">Телефон <span aria-hidden="true">*</span></label>
+                    <input type="tel" name="phone" id="phone" autocomplete="tel" placeholder="+7 (900) 123-45-67" required aria-describedby="phone-hint phone-error">
+                    <small class="hint" id="phone-hint">Допустимы цифры, пробелы, скобки, дефис и знак +.</small>
+                    <small class="error-text" id="phone-error"></small>
+                </div>
+
+                <div class="field" id="education-group">
+                    <label for="education">Образование <span aria-hidden="true">*</span></label>
+                    <select name="education" id="education" required aria-describedby="education-error">
+                        <option value="">Выберите уровень образования</option>
+                        <option value="Базовое">Базовое</option>
+                        <option value="Среднее">Среднее</option>
+                        <option value="Высшее">Высшее</option>
+                    </select>
+                    <small class="error-text" id="education-error"></small>
+                </div>
+
+                <fieldset class="field choice-field" id="sex-group" aria-describedby="sex-error">
+                    <legend>Пол <span aria-hidden="true">*</span></legend>
+                    <div class="choice-list choice-list--inline">
+                        <label class="choice"><input type="radio" name="sex" id="sex-m" value="Мужской"> Мужской</label>
+                        <label class="choice"><input type="radio" name="sex" id="sex-f" value="Женский"> Женский</label>
+                    </div>
+                    <small class="error-text" id="sex-error"></small>
+                </fieldset>
+
+                <fieldset class="field choice-field" id="hobby-group" aria-describedby="hobby-error">
+                    <legend>Хобби <span aria-hidden="true">*</span></legend>
+                    <div class="choice-list">
+                        <label class="choice"><input type="checkbox" name="hobby" id="hobby-1" value="Спорт"> Спорт</label>
+                        <label class="choice"><input type="checkbox" name="hobby" id="hobby-2" value="Программирование"> Программирование</label>
+                        <label class="choice"><input type="checkbox" name="hobby" id="hobby-3" value="Рисование"> Рисование</label>
+                    </div>
+                    <small class="error-text" id="hobby-error"></small>
+                </fieldset>
+
+                <div class="field" id="about-group">
+                    <label for="about">О себе <span aria-hidden="true">*</span></label>
+                    <textarea name="about" id="about" rows="5" maxlength="500" placeholder="Расскажите немного о себе" required aria-describedby="about-hint about-error"></textarea>
+                    <small class="hint" id="about-hint">До 500 символов.</small>
+                    <small class="error-text" id="about-error"></small>
+                </div>
+
+                <button type="submit">Отправить анкету</button>
+                <p class="required-note">* Поля обязательны для заполнения</p>
+            </form>
+
+            <section class="result" id="result" aria-live="polite" aria-labelledby="result-title" hidden>
+                <h2 id="result-title">Анкета отправлена</h2>
+                <div id="result-content"></div>
+            </section>
+        </section>
+    </main>
+</body>
+</html>
