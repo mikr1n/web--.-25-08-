@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 930px;
+  margin: 24px auto;
+  padding: 0 16px;
+  color: #222;
+  background: #fff;
+  font: 16px/1.45 Arial, sans-serif;
+}
+
+header {
+  padding-bottom: 12px;
+  border-bottom: 1px solid #ccc;
+}
+
+.lab-title {
+  margin: 0 0 8px;
+  font-weight: bold;
+}
+
+nav,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+nav {
+  gap: 6px 16px;
+}
+
+a {
+  color: #174e8c;
+}
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+}
+
+.post-nav {
+  margin-top: 16px;
+}
+
+h1 {
+  margin: 18px 0 12px;
+  font-size: 25px;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+form {
+  margin: 0 0 18px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 6px;
+  border: 1px solid #999;
+  border-radius: 2px;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+}
+
+.error {
+  margin: 0 0 10px;
+  color: #a32020;
+}
+
+button {
+  padding: 5px 9px;
+  border: 1px solid #999;
+  border-radius: 3px;
+  color: inherit;
+  background: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #ebebeb;
+}
+
+button[type="submit"],
+button[aria-pressed="true"] {
+  border-color: #70859a;
+  background: #e7eef5;
+}
+
+.table-box {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 8px;
+  border: 1px solid #ccc;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+th {
+  background: #f2f2f2;
+}
+
+.number {
+  white-space: nowrap;
+}
+
+.editing {
+  background: #f9f4dc;
+}
+
+.total {
+  text-align: right;
+}
+
+.post-list {
+  padding: 0;
+  list-style: none;
+}
+
+.post {
+  padding: 12px 0;
+  border-top: 1px solid #ccc;
+}
+
+article {
+  overflow-wrap: anywhere;
+}
+
+time {
+  color: #555;
+  font-size: 14px;
+}
+
+.post-text {
+  margin: 8px 0 12px;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 570px) {
+  .fields {
+    display: block;
+  }
+
+  table {
+    min-width: 520px;
+  }
+}
