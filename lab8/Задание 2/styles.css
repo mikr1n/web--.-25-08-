@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #242424;
+  background: white;
+  font: 16px/1.45 Arial, sans-serif;
+}
+
+main {
+  max-width: 780px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 28px;
+}
+
+h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+form {
+  padding: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+}
+
+label {
+  display: block;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 5px 7px;
+  border: 1px solid #999;
+  border-radius: 2px;
+  background: white;
+}
+
+button {
+  padding: 4px 9px;
+  cursor: pointer;
+}
+
+.error {
+  margin: 8px 0 0;
+  color: #9c2020;
+}
+
+label {
+  margin-bottom: 10px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+form > button {
+  margin-top: 8px;
+}
+
+.post-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post {
+  padding: 12px 0;
+  border-bottom: 1px solid #ccc;
+  overflow-wrap: anywhere;
+}
+
+.post h3,
+.post h2 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+time {
+  color: #545454;
+  font-size: 14px;
+}
+
+.post-text {
+  margin: 8px 0 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
