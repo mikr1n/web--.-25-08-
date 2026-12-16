@@ -1,0 +1,44 @@
+:root {
+  --square: 24px;
+  --square-gap: 6px;
+  --digit-gap: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.digits {
+  display: flex;
+  gap: var(--digit-gap);
+}
+
+.digit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--square-gap);
+}
+
+.digit-row {
+  display: flex;
+  gap: var(--square-gap);
+}
+
+.pixel {
+  width: var(--square);
+  height: var(--square);
+}
+
+.filled {
+  background-color: #18243a;
+}
+
+@media (max-width: 400px) {
+  :root {
+    --square: 17px;
+    --square-gap: 4px;
+    --digit-gap: 18px;
+  }
+}

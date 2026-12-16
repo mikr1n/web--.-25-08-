@@ -1,0 +1,118 @@
+:root {
+  --row-height: 150px;
+  --inset: 15px;
+}
+
+body {
+  margin: 0;
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.layout {
+  display: none;
+  flex-direction: column;
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.mobile {
+  display: flex;
+  font-size: 12px;
+}
+
+.row,
+.stack {
+  display: flex;
+}
+
+.stack {
+  flex-direction: column;
+}
+
+.row,
+.stack,
+.cell,
+.spacer {
+  --share: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 0;
+}
+
+.row > *,
+.stack > * {
+  flex: 0 0 var(--share);
+}
+
+.band {
+  flex: none;
+  height: calc(var(--row-height) * var(--rows, 1));
+}
+
+.two-rows { --rows: 2; }
+.three-rows { --rows: 3; }
+.four-rows { --rows: 4; }
+.six-rows { --rows: 6; }
+
+.twelfth { --share: calc(100% / 12); }
+.sixth { --share: calc(100% / 6); }
+.quarter { --share: 25%; }
+.third { --share: calc(100% / 3); }
+.three-eighths { --share: 37.5%; }
+.half { --share: 50%; }
+.two-thirds { --share: calc(200% / 3); }
+
+.cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--inset) solid #000;
+  white-space: nowrap;
+}
+
+.indian-red { background-color: #CD5C5C; }
+.crimson { background-color: #DC143C; }
+.dark-red { background-color: #8B0000; }
+.red { background-color: #FF0000; }
+.pink { background-color: #FFC0CB; }
+.hot-pink { background-color: #FF69B4; }
+.violet-red { background-color: #C71585; }
+.green-yellow { background-color: #ADFF2F; }
+.lime { background-color: #00FF00; }
+.lime-green { background-color: #32CD32; }
+.spring-green { background-color: #00FA9A; }
+.sea-green { background-color: #2E8B57; }
+.dark-green { background-color: #006400; }
+.yellow-green { background-color: #9ACD32; }
+.olive { background-color: #808000; }
+.light-salmon { background-color: #FFA07A; }
+.orange-red { background-color: #FF4500; }
+.rosy-brown { background-color: #BC8F8F; }
+.sandy-brown { background-color: #F4A460; }
+.chocolate { background-color: #D2691E; }
+.saddle-brown { background-color: #8B4513; }
+.brown { background-color: #A52A2A; }
+
+@media (min-width: 768px) {
+  .mobile {
+    display: none;
+  }
+
+  .tablet {
+    display: flex;
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .tablet {
+    display: none;
+  }
+
+  .wide {
+    display: flex;
+    font-size: 16px;
+  }
+}
